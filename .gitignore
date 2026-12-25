@@ -1,0 +1,9 @@
+# Runtime files
+balance.log
+*.log
+*.lnk
+
+# Local build output
+bin/
+obj/
+*.tmp

@@ -125,4 +125,4 @@ This is a personal project, but issues and pull requests are welcome. If it does
 
 ## License
 
-[MIT](LICENSE) © 2026 arshadhuh
+[MIT](LICENSE) © 2026 Arshad Ahmad
